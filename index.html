@@ -20,7 +20,7 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --void:    #04040E;
+    --void:    #000000;
     --deep:    #0A0A1A;
     --card:    #0E0E22;
     --border:  #1E1E3A;
@@ -39,7 +39,13 @@
   html { scroll-behavior: smooth; }
 
   body {
-    background: var(--void);
+    background-color: var(--void);
+    background-image:
+      radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,0.55) 100%),
+      radial-gradient(ellipse 900px 650px at 18% 12%, rgba(91,45,142,0.22), transparent 60%),
+      radial-gradient(ellipse 750px 950px at 88% 55%, rgba(153,69,255,0.15), transparent 65%),
+      radial-gradient(ellipse 1000px 750px at 45% 98%, rgba(20,241,149,0.06), transparent 60%);
+    background-attachment: fixed;
     color: var(--body);
     font-family: 'Inter', sans-serif;
     font-size: 16px;
@@ -124,6 +130,7 @@
     height: 42px;
     border-radius: 50%;
     background: var(--card);
+    box-shadow: 0 20px 45px -12px rgba(0,0,0,0.75), 0 0 0 1px rgba(153,69,255,0.05);
     border: 1px solid var(--border);
     color: var(--gold);
     font-size: 1.1rem;
@@ -141,6 +148,7 @@
   .buy-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2rem; }
   .buy-step {
     background: var(--card);
+    box-shadow: 0 20px 45px -12px rgba(0,0,0,0.75), 0 0 0 1px rgba(153,69,255,0.05);
     border: 1px solid var(--border);
     border-radius: 4px;
     padding: 1.5rem;
@@ -233,6 +241,7 @@
   /* ── LISTINGS GRID ── */
   .listing-card {
     background: var(--card);
+    box-shadow: 0 20px 45px -12px rgba(0,0,0,0.75), 0 0 0 1px rgba(153,69,255,0.05);
     border: 1px solid var(--border);
     border-radius: 4px;
     padding: 1.1rem 1.25rem;
@@ -256,6 +265,7 @@
   /* ── PRINCIPLE CARDS ── */
   .principle-card {
     background: var(--card);
+    box-shadow: 0 20px 45px -12px rgba(0,0,0,0.75), 0 0 0 1px rgba(153,69,255,0.05);
     border: 1px solid var(--border);
     border-radius: 4px;
     padding: 1.4rem;
@@ -267,6 +277,7 @@
   /* ── CHART EMBED ── */
   .chart-frame {
     background: var(--card);
+    box-shadow: 0 20px 45px -12px rgba(0,0,0,0.75), 0 0 0 1px rgba(153,69,255,0.05);
     border: 1px solid var(--border);
     border-radius: 4px;
     min-height: 420px;
@@ -403,8 +414,8 @@
   /* ── ORBITAL CLOCK ── */
   #orbit-wrap {
     position: relative;
-    width: 280px;
-    height: 280px;
+    width: 360px;
+    height: 360px;
     margin: 0 auto 3rem;
   }
   #orbit-svg {
@@ -427,30 +438,48 @@
   }
   .orbit-countdown {
     font-family: 'Orbitron', monospace;
-    font-size: 0.7rem;
-    color: var(--dim);
-    letter-spacing: 0.15em;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #C7D2E8;
+    letter-spacing: 0.18em;
     text-transform: uppercase;
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.6rem;
+    text-shadow: 0 0 12px rgba(4,4,14,0.9);
   }
   #countdown-display {
     font-family: 'Space Mono', monospace;
-    font-size: 1rem;
+    font-size: 1.2rem;
     font-weight: 700;
     color: var(--gold);
     text-align: center;
     line-height: 1.4;
   }
   .cd-num {
-    font-size: 1.4rem;
+    font-size: 1.75rem;
     color: var(--fire);
+    text-shadow: 0 0 16px rgba(231,76,60,0.5);
+  }
+  .cd-days {
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: #C7D2E8;
+    letter-spacing: 0.16em;
+    text-shadow: 0 0 10px rgba(4,4,14,0.9);
+  }
+  .cd-time {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--gold);
+    text-shadow: 0 0 12px rgba(212,160,23,0.4);
   }
   .orbit-date {
     font-family: 'Space Mono', monospace;
-    font-size: 0.6rem;
+    font-size: 0.72rem;
+    font-weight: 700;
     color: var(--crimson);
     letter-spacing: 0.1em;
-    margin-top: 0.5rem;
+    margin-top: 0.6rem;
+    text-shadow: 0 0 10px rgba(4,4,14,0.9);
   }
 
   /* ── SOLANA BADGE ── */
@@ -542,6 +571,7 @@
     position: relative;
     z-index: 1;
     background: var(--card);
+    box-shadow: 0 20px 45px -12px rgba(0,0,0,0.75), 0 0 0 1px rgba(153,69,255,0.05);
     border-top: 1px solid var(--border);
     border-bottom: 1px solid var(--border);
   }
@@ -586,6 +616,7 @@
   .about-text p:last-child { margin-bottom: 0; }
   .asteroid-card {
     background: var(--card);
+    box-shadow: 0 20px 45px -12px rgba(0,0,0,0.75), 0 0 0 1px rgba(153,69,255,0.05);
     border: 1px solid var(--border);
     border-radius: 4px;
     padding: 2rem;
@@ -620,6 +651,7 @@
     color: var(--gold);
     font-weight: 700;
     font-size: 0.85rem;
+    text-align: right;
   }
   .fact-v.red { color: var(--fire); }
 
@@ -632,6 +664,7 @@
     font-weight: 700;
     color: var(--white);
     background: var(--card);
+    box-shadow: 0 20px 45px -12px rgba(0,0,0,0.75), 0 0 0 1px rgba(153,69,255,0.05);
     border: 1px solid var(--border);
     padding: 1rem 2.5rem;
     border-radius: 4px;
@@ -662,6 +695,7 @@
     gap: 1rem;
     padding: 0.9rem 1.1rem;
     background: var(--card);
+    box-shadow: 0 20px 45px -12px rgba(0,0,0,0.75), 0 0 0 1px rgba(153,69,255,0.05);
     border: 1px solid var(--border);
     border-radius: 3px;
   }
@@ -708,6 +742,7 @@
     border-radius: 50%;
     border: 2px solid var(--border);
     background: var(--card);
+    box-shadow: 0 20px 45px -12px rgba(0,0,0,0.75), 0 0 0 1px rgba(153,69,255,0.05);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -797,6 +832,7 @@
   }
   .play-card {
     background: var(--card);
+    box-shadow: 0 20px 45px -12px rgba(0,0,0,0.75), 0 0 0 1px rgba(153,69,255,0.05);
     border: 1px solid var(--border);
     border-radius: 4px;
     padding: 1.75rem;
@@ -923,13 +959,20 @@
     .playbook-grid { grid-template-columns: 1fr; }
     .buy-steps { grid-template-columns: repeat(2, 1fr); }
     .nasa-banner-grid { grid-template-columns: 1fr !important; text-align: left; }
-    .nasa-banner-grid > div:last-child { flex-direction: row !important; flex-wrap: wrap; }
+    .nasa-banner-grid > div:last-child { flex-direction: row !important; flex-wrap: nowrap !important; width: 100%; gap: .5rem; }
+    .nasa-banner-grid > div:last-child > div { flex: 1 1 0; min-width: 0; }
     .grid-2 { grid-template-columns: 1fr !important; }
     .grid-3 { grid-template-columns: 1fr !important; }
     .grid-4 { grid-template-columns: repeat(2, 1fr) !important; }
     .grid-5 { grid-template-columns: repeat(2, 1fr) !important; }
     .footer-links { flex-wrap: wrap; row-gap: 0.75rem; }
-    #orbit-wrap { width: 220px; height: 220px; }
+    #orbit-wrap { width: 280px; height: 280px; }
+    .orbit-countdown { font-size: 0.68rem; margin-bottom: 0.4rem; }
+    #countdown-display { font-size: 0.95rem; line-height: 1.3; }
+    .cd-num { font-size: 1.4rem; }
+    .cd-days { font-size: 0.55rem; }
+    .cd-time { font-size: 0.8rem; }
+    .orbit-date { font-size: 0.58rem; margin-top: 0.4rem; }
     .hero-warning { font-size: 0.55rem; padding: 0.3rem 0.75rem; text-align: center; }
     h1 { letter-spacing: 0.02em; }
     .listings-grid, .principles-grid { grid-template-columns: 1fr !important; }
@@ -937,7 +980,13 @@
 
   @media (max-width: 480px) {
     .grid-4, .grid-5, .buy-steps { grid-template-columns: 1fr !important; }
-    #orbit-wrap { width: 180px; height: 180px; }
+    #orbit-wrap { width: 230px; height: 230px; }
+    .orbit-countdown { font-size: 0.56rem; margin-bottom: 0.3rem; }
+    #countdown-display { font-size: 0.78rem; line-height: 1.25; }
+    .cd-num { font-size: 1.15rem; }
+    .cd-days { font-size: 0.46rem; }
+    .cd-time { font-size: 0.66rem; }
+    .orbit-date { font-size: 0.48rem; margin-top: 0.3rem; }
   }
 </style>
 </head>
@@ -979,12 +1028,13 @@
   <!-- Orbital countdown -->
   <div id="orbit-wrap">
     <svg id="orbit-svg" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="140" cy="140" r="115" stroke="#1E1E3A" stroke-width="1"/>
-      <circle cx="140" cy="140" r="115" stroke="url(#ring-grad)" stroke-width="1.5"
-              stroke-dasharray="50 680" stroke-dashoffset="0" opacity="0.7"/>
-      <circle cx="140" cy="140" r="50" stroke="#1A3A6A" stroke-width="1" stroke-dasharray="4 8"/>
-      <circle cx="140" cy="90" r="10" fill="#1A6AE0" opacity="0.9"/>
-      <circle cx="140" cy="90" r="10" fill="none" stroke="#4A9AFF" stroke-width="1.5"/>
+      <circle cx="140" cy="140" r="108" fill="url(#panel-fade)"/>
+      <circle cx="140" cy="140" r="115" stroke="#32335C" stroke-width="1.5"/>
+      <circle cx="140" cy="140" r="115" stroke="url(#ring-grad)" stroke-width="2"
+              stroke-dasharray="50 680" stroke-dashoffset="0" opacity="0.85"/>
+      <circle cx="140" cy="140" r="65" stroke="#2E5FA8" stroke-width="1.3" stroke-dasharray="4 8" opacity="0.9"/>
+      <circle cx="140" cy="75" r="10" fill="#1A6AE0" opacity="0.9"/>
+      <circle cx="140" cy="75" r="10" fill="none" stroke="#4A9AFF" stroke-width="1.5"/>
       <ellipse cx="140" cy="25" rx="8" ry="5" fill="#C0392B" transform="rotate(0 140 140)"/>
       <ellipse cx="140" cy="25" rx="8" ry="5" fill="none" stroke="#FFD700" stroke-width="1"
                transform="rotate(0 140 140)" opacity="0.8"/>
@@ -998,6 +1048,11 @@
           <stop offset="0%" stop-color="#C0392B"/>
           <stop offset="100%" stop-color="#FFD700"/>
         </linearGradient>
+        <radialGradient id="panel-fade" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#04040E" stop-opacity="0.6"/>
+          <stop offset="65%" stop-color="#04040E" stop-opacity="0.35"/>
+          <stop offset="100%" stop-color="#04040E" stop-opacity="0"/>
+        </radialGradient>
       </defs>
     </svg>
     <div id="orbit-label">
@@ -1011,7 +1066,7 @@
 
   <p class="hero-desc">
     The closest asteroid approach in recorded history becomes the most anticipated
-    crypto event of the decade. APOPHIS token, an SPL token on <strong style="color:var(--sol)">Solana</strong>, fuses celestial inevitability with
+    crypto event of the decade. $APOPHIS token, an SPL token on <strong style="color:var(--sol)">Solana</strong>, fuses celestial inevitability with
     decentralized finance. Near-zero fees. Sub-second finality. Because when chaos hits, speed is everything.
   </p>
   <div class="btn-row">
@@ -1044,7 +1099,7 @@
 </div>
 
 <div class="sol-banner">
-  Built on <strong>Solana</strong> &nbsp;·&nbsp; SPL Token Standard &nbsp;·&nbsp; <em>~$0.000025</em> avg tx cost &nbsp;·&nbsp; <em>65,000+</em> TPS &nbsp;·&nbsp; <strong>~400ms</strong> block time &nbsp;·&nbsp; Audited on Solscan
+  Built on <strong>Solana</strong> · SPL Token Standard · <em>~$0.000025</em> avg tx cost · <em>65,000+</em> TPS · <strong>~400ms</strong> block time · Audited on Solscan
 </div>
 
 <!-- NASA CONFIRMATION BANNER -->
@@ -1234,12 +1289,12 @@
         <div style="position:absolute;top:1rem;right:1.25rem;font-family:'Orbitron',monospace;font-size:2.5rem;font-weight:900;color:rgba(212,160,23,0.06);">🔒</div>
         <p class="eyebrow" style="margin-bottom:1rem;">Vault mechanics</p>
         <div style="display:flex;flex-direction:column;gap:.75rem;">
-          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.85rem;"><span style="color:var(--dim)">Vault type</span><span style="color:var(--white);font-family:'Space Mono',monospace;font-size:.78rem;">Squads Protocol multisig</span></div>
-          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.85rem;"><span style="color:var(--dim)">Chain</span><span style="color:var(--sol)">◎ Solana mainnet</span></div>
-          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.85rem;"><span style="color:var(--dim)">Unlock condition</span><span style="color:var(--gold);font-family:'Space Mono',monospace;font-size:.78rem;">April 13, 2029 00:00 UTC</span></div>
-          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.85rem;"><span style="color:var(--dim)">Verifiable on</span><span style="color:var(--sol-teal)">Solscan · Real-time</span></div>
-          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.85rem;"><span style="color:var(--dim)">Snapshot for distribution</span><span style="color:var(--white);font-family:'Space Mono',monospace;font-size:.78rem;">Apr 13 2029, 00:00 UTC</span></div>
-          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;font-size:.85rem;"><span style="color:var(--dim)">Recipients</span><span style="color:var(--gold)">Top 2,029 holders</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.85rem;"><span style="color:var(--dim)">Vault type</span><span style="color:var(--white);font-family:'Space Mono',monospace;font-size:.78rem;text-align:right;">Squads Protocol multisig</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.85rem;"><span style="color:var(--dim)">Chain</span><span style="color:var(--sol);text-align:right;">◎ Solana mainnet</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.85rem;"><span style="color:var(--dim)">Unlock condition</span><span style="color:var(--gold);font-family:'Space Mono',monospace;font-size:.78rem;text-align:right;">April 13, 2029 00:00 UTC</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.85rem;"><span style="color:var(--dim)">Verifiable on</span><span style="color:var(--sol-teal);text-align:right;">Solscan · Real-time</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.85rem;"><span style="color:var(--dim)">Snapshot for distribution</span><span style="color:var(--white);font-family:'Space Mono',monospace;font-size:.78rem;text-align:right;">Apr 13 2029, 00:00 UTC</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;font-size:.85rem;"><span style="color:var(--dim)">Recipients</span><span style="color:var(--gold);text-align:right;">Top 2,029 holders</span></div>
         </div>
       </div>
 
@@ -1307,7 +1362,7 @@
         <div style="position:absolute;top:.75rem;right:1rem;font-family:'Orbitron',monospace;font-size:2rem;color:rgba(20,241,149,0.07);font-weight:900;">🛸</div>
         <p class="eyebrow" style="color:var(--sol-teal);margin-bottom:.5rem;">News-reactive, when NASA posts</p>
         <div style="font-family:'Orbitron',monospace;font-size:.9rem;font-weight:700;color:var(--white);margin-bottom:.75rem;">NASA Moment Events</div>
-        <p style="font-size:.82rem;color:var(--dim);line-height:1.6;margin-bottom:.75rem;">Every NASA Apophis announcement, telescope sighting update, or major science article becomes an APOPHIS token moment. The science validates the narrative for free, and the community already exists to amplify it.</p>
+        <p style="font-size:.82rem;color:var(--dim);line-height:1.6;margin-bottom:.75rem;">Every NASA Apophis announcement, telescope sighting update, or major science article becomes an $APOPHIS token moment. The science validates the narrative for free, and the community already exists to amplify it.</p>
         <div style="background:rgba(20,241,149,.05);border:1px solid rgba(20,241,149,.2);border-radius:3px;padding:.75rem;font-size:.78rem;color:var(--sol-teal);">NASA posts → Community tweets<br/>Media covers flyby → $APOPHIS trends<br/>Each update = organic marketing<br/>Science working for the token 24/7</div>
       </div>
     </div>
@@ -1349,7 +1404,7 @@
             <li>SPL token deployment on Solana mainnet, mint authority revoked at launch</li>
             <li>Website, whitepaper, and brand identity launch</li>
             <li>Community seed round & presale (max 5,000 early Phantom wallets)</li>
-            <li>First DEX listings: <strong style="color:var(--sol-teal)">Raydium</strong>, <strong style="color:var(--sol)">Jupiter Aggregator</strong>, Orca</li>
+            <li><span>First DEX listings: <strong style="color:var(--sol-teal)">Raydium</strong>, <strong style="color:var(--sol);white-space:nowrap;">Jupiter Aggregator</strong>, Orca</span></li>
             <li>CoinGecko, CoinMarketCap & Birdeye listing applications</li>
             <li>Twitter/X, Telegram, and Discord communities launched</li>
           </ul>
@@ -1431,10 +1486,10 @@
     <div class="impact-date">April 13, 2029</div>
     <h2 style="color:var(--white)">The most watched <span class="gold">asteroid flyby</span><br/>in human history</h2>
     <p class="impact-body">
-      For the first time ever, billions of people will watch a mountain-sized space rock race across the night sky with their naked eyes. Apophis will pass closer than satellites, over Europe, Africa, and Asia, on a Friday the 13th. The media coverage will be unlike anything crypto has ever been adjacent to. APOPHIS token is already here, already named, already positioned.
+      For the first time ever, billions of people will watch a mountain-sized space rock race across the night sky with their naked eyes. Apophis will pass closer than satellites, over Europe, Africa, and Asia, on a Friday the 13th. The media coverage will be unlike anything crypto has ever been adjacent to. $APOPHIS token is already here, already named, already positioned.
     </p>
     <div class="btn-row" style="justify-content:center;">
-      <a class="btn btn-primary" href="#liquidity">See where the liquidity lives →</a>
+      <a class="btn btn-primary" href="https://pump.fun" target="_blank">🚀 Buy $APOPHIS on pump.fun&nbsp;→</a>
     </div>
   </div>
 </div>
@@ -1567,7 +1622,7 @@
     <h2>Starting on <span style="color:var(--sol-teal);">pump.fun</span></h2>
     <p style="max-width:620px;font-size:0.95rem;color:var(--body);margin-bottom:3rem;">No presale, no early access, no special deal for the team — $APOPHIS starts exactly where every other holder starts: a public bonding curve on pump.fun. Here's exactly how it launches.</p>
 
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;margin-bottom:3rem;">
+    <div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;margin-bottom:3rem;">
       <div>
         <div style="background:var(--card);border:1px solid var(--border);border-radius:4px;padding:2rem;position:relative;overflow:hidden;">
           <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--sol),var(--sol-teal));"></div>
@@ -1605,7 +1660,7 @@
 
     <div style="background:var(--card);border:1px solid var(--border);border-radius:4px;padding:2rem;">
       <p class="eyebrow" style="color:var(--sol-teal);margin-bottom:1.25rem;">What to Know Before You Buy</p>
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;">
+      <div class="grid-3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;">
         <div><div style="font-family:'Orbitron',monospace;font-size:0.8rem;font-weight:700;color:var(--white);margin-bottom:0.5rem;">📈 How the Price Moves</div><p style="font-size:0.8rem;color:var(--dim);">Every buy moves up the bonding curve, every sell moves down it. There's no presale or team allocation, so the first buyer and the thousandth buyer trade on the exact same public curve; price reflects real demand, not a private round.</p></div>
         <div><div style="font-family:'Orbitron',monospace;font-size:0.8rem;font-weight:700;color:var(--white);margin-bottom:0.5rem;">🛡️ Verify Before You Buy</div><p style="font-size:0.8rem;color:var(--dim);">Copycat tickers are common on pump.fun. Always confirm the contract address from this page or official $APOPHIS socials, and never trust a link from a DM or random reply, even if the account looks legitimate.</p></div>
         <div><div style="font-family:'Orbitron',monospace;font-size:0.8rem;font-weight:700;color:var(--white);margin-bottom:0.5rem;">🔄 What Happens at Migration</div><p style="font-size:0.8rem;color:var(--dim);">Once the curve completes (~$69K market cap), liquidity auto-migrates to Raydium and locks permanently. There's nothing for holders to do; trading continues without interruption, just on a new venue.</p></div>
@@ -1693,7 +1748,7 @@
 
     <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-bottom:2.5rem;" class="listings-grid">
       <a href="https://twitter.com/apophistoken" target="_blank" class="listing-card" style="text-decoration:none;">
-        <div style="font-size:1.3rem;">🐦</div>
+        <div style="font-size:1.3rem;font-weight:900;color:var(--white);line-height:1;">𝕏</div>
         <div class="listing-name">Twitter / X</div>
         <p class="listing-desc">Follow @apophistoken for updates and announcements.</p>
       </a>
@@ -1735,7 +1790,7 @@
       </div>
       <div style="display:flex;justify-content:space-between;align-items:center;padding:.6rem 0;font-size:.85rem;">
         <span style="color:var(--dim)">Team</span>
-        <span style="font-family:'Space Mono',monospace;color:var(--dim);">[ add team info once finalized ]</span>
+        <span style="font-family:'Space Mono',monospace;color:var(--dim);text-align:right;">[ add team info once finalized ]</span>
       </div>
     </div>
   </div>
@@ -1794,7 +1849,7 @@
     <a href="#">Discord</a>
   </div>
   <div class="disclaimer">
-    APOPHIS token is an independent, community-built digital asset and is not affiliated with, endorsed by, or sponsored by NASA, ESA, JAXA, or any government space agency. This website is for informational and entertainment purposes only and does not constitute financial, investment, or legal advice. Cryptocurrency investments carry significant risk including total loss of capital. The APOPHIS asteroid (99942) will safely pass Earth in 2029 with zero impact risk according to NASA. Past performance of any token is not indicative of future results. Always do your own research. Not financial advice.
+    $APOPHIS token is an independent, community-built digital asset and is not affiliated with, endorsed by, or sponsored by NASA, ESA, JAXA, or any government space agency. This website is for informational and entertainment purposes only and does not constitute financial, investment, or legal advice. Cryptocurrency investments carry significant risk including total loss of capital. The APOPHIS asteroid (99942) will safely pass Earth in 2029 with zero impact risk according to NASA. Past performance of any token is not indicative of future results. Always do your own research. Not financial advice.
   </div>
 </footer>
 
@@ -1809,50 +1864,132 @@
     H = canvas.height = window.innerHeight;
   }
 
+  function scheduleNext(now, depthT) {
+    // Nearer/bigger stars twinkle a bit more often than far ones, but every
+    // star stays within the 5s-and-up rhythm that was asked for.
+    const base = 5000 + Math.random() * 10000 * (1 - depthT * 0.3);
+    const longTail = Math.random() < 0.25 ? Math.random() * 8000 : 0;
+    return now + base + longTail;
+  }
+
+  function makeStar(x, y, r, depthT, now) {
+    const warm = Math.random() < 0.12;
+    return {
+      x, y, r, depthT,
+      parallax: 0.025 + depthT * 0.5,     // nearer stars drift past faster while scrolling
+      sharpness: 0.75 + depthT * 0.85,    // gentle glow curve, near stars only slightly crisper
+      peak: 0.78 + depthT * 0.22,         // every flicker now reaches a strong, clearly visible brightness
+      baseAlpha: (Math.random() * 0.3 + 0.1) * (0.7 + depthT * 0.3),
+      color: warm ? '255,220,180' : '200,200,255',
+      nextTwinkle: now + Math.random() * 15000,
+      twinkling: false,
+      twinkleStart: 0,
+      twinkleDur: 0
+    };
+  }
+
+  // Finds the emptiest cells of a coarse grid over the existing field so the
+  // bigger feature stars land in actual gaps instead of just anywhere.
+  function findSparseSpots(existing, count) {
+    const cols = 10, rows = 7;
+    const cellW = W / cols, cellH = H / rows;
+    const density = new Array(cols * rows).fill(0);
+    for (const s of existing) {
+      const cx = Math.min(cols - 1, Math.max(0, Math.floor(s.x / cellW)));
+      const cy = Math.min(rows - 1, Math.max(0, Math.floor(s.y / cellH)));
+      density[cy * cols + cx]++;
+    }
+    const order = density.map((_, i) => i).sort((a, b) => density[a] - density[b]);
+    const spots = [];
+    for (let i = 0; i < count; i++) {
+      const idx = order[i % order.length];
+      const cx = idx % cols, cy = Math.floor(idx / cols);
+      spots.push({
+        x: cx * cellW + Math.random() * cellW,
+        y: cy * cellH + Math.random() * cellH
+      });
+    }
+    return spots;
+  }
+
   function initStars(n) {
     stars = [];
+    const now = performance.now();
+    const R_MIN = 0.1, R_MAX = 1.9;
     for (let i = 0; i < n; i++) {
-      stars.push({
-        x: Math.random() * W,
-        y: Math.random() * H,
-        r: Math.random() * 1.2 + 0.1,
-        alpha: Math.random() * 0.8 + 0.1,
-        speed: Math.random() * 0.015 + 0.003,
-        phase: Math.random() * Math.PI * 2
-      });
+      const r = Math.random() * (R_MAX - R_MIN) + R_MIN;
+      // 0 = smallest/farthest star, 1 = largest/nearest star.
+      const depthT = (r - R_MIN) / (R_MAX - R_MIN);
+      stars.push(makeStar(Math.random() * W, Math.random() * H, r, depthT, now));
+    }
+
+    // Bigger feature stars dropped into the field's emptiest spots. depthT is
+    // pinned near 1 (max), which through the same formulas above also makes
+    // them the brightest-flickering stars on the page.
+    const FEATURE_COUNT = 20;
+    const spots = findSparseSpots(stars, FEATURE_COUNT);
+    for (const spot of spots) {
+      const r = 2.1 + Math.random() * 0.9; // clearly bigger than the 0.1-1.9 regular range
+      const depthT = 0.96 + Math.random() * 0.04;
+      stars.push(makeStar(spot.x, spot.y, r, depthT, now));
     }
   }
 
-  let frame = 0;
-  function draw() {
+  function draw(now) {
     ctx.clearRect(0, 0, W, H);
-    const t = frame * 0.008;
+    const scrollY = window.scrollY || window.pageYOffset || 0;
+
     for (const s of stars) {
-      const a = s.alpha * (0.6 + 0.4 * Math.sin(t * s.speed * 60 + s.phase));
+      let a = s.baseAlpha;
+
+      if (!s.twinkling && now >= s.nextTwinkle) {
+        s.twinkling = true;
+        s.twinkleStart = now;
+        // Slow, deliberate glow rather than a quick blink - a few seconds per flicker.
+        s.twinkleDur = (3200 - s.depthT * 900) + Math.random() * 1400;
+      }
+
+      if (s.twinkling) {
+        const p = (now - s.twinkleStart) / s.twinkleDur;
+        if (p >= 1) {
+          s.twinkling = false;
+          s.nextTwinkle = scheduleNext(now, s.depthT);
+        } else {
+          // Higher sharpness = narrower, snappier peak instead of a gentle ease.
+          const boost = Math.pow(Math.sin(p * Math.PI), s.sharpness);
+          a = s.baseAlpha + boost * (s.peak - s.baseAlpha);
+        }
+      }
+
+      // Parallax: nearer (bigger) stars move more per pixel scrolled, wrapping
+      // around the viewport height so the field never visibly runs out.
+      let renderY = (s.y - scrollY * s.parallax) % H;
+      if (renderY < 0) renderY += H;
+
       ctx.beginPath();
-      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(200,200,255,${a})`;
+      ctx.arc(s.x, renderY, s.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(${s.color},${a})`;
       ctx.fill();
     }
-    frame++;
     requestAnimationFrame(draw);
   }
 
   resize();
-  initStars(320);
-  draw();
-  window.addEventListener('resize', () => { resize(); initStars(320); });
+  initStars(360);
+  requestAnimationFrame(draw);
+  window.addEventListener('resize', () => { resize(); initStars(360); });
 })();
 
 (function () {
   const target = new Date('2029-04-13T00:00:00Z');
+  const display = document.getElementById('countdown-display');
+  if (!display) return;
 
   function update() {
     const now = new Date();
     let diff = target - now;
     if (diff < 0) {
-      document.getElementById('countdown-display').innerHTML =
-        '<span style="color:#E74C3C">🚀 APOPHIS HAS PASSED</span>';
+      display.innerHTML = '<span style="color:#E74C3C">🚀 APOPHIS HAS PASSED</span>';
       return;
     }
     const d = Math.floor(diff / 86400000); diff %= 86400000;
@@ -1860,14 +1997,30 @@
     const m = Math.floor(diff / 60000);    diff %= 60000;
     const s = Math.floor(diff / 1000);
 
-    document.getElementById('countdown-display').innerHTML =
+    display.innerHTML =
       `<span class="cd-num">${d}</span><br/>
-       <span style="font-size:0.55rem;color:var(--dim);letter-spacing:0.12em">DAYS</span>&nbsp;&nbsp;
-       <span style="font-size:0.9rem;color:var(--gold)">${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}</span>`;
+       <span class="cd-days">DAYS</span>&nbsp;&nbsp;
+       <span class="cd-time">${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}</span>`;
   }
 
-  update();
-  setInterval(update, 1000);
+  // setInterval drifts over time and gets throttled on background tabs, which
+  // can make the display skip or freeze. Instead, always schedule the next
+  // tick for the next real second boundary, so it self-corrects every time.
+  let timer = null;
+  function tick() {
+    update();
+    const delay = 1000 - (Date.now() % 1000);
+    timer = setTimeout(tick, delay);
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) {
+      clearTimeout(timer);
+      tick();
+    }
+  });
+
+  tick();
 })();
 
 // ── MOBILE NAV TOGGLE ──
@@ -1939,7 +2092,11 @@
   }
 
   function earthPos() {
-    return { x: W * 0.85, y: H * 0.80, r: Math.max(24, Math.min(W, H) * 0.035) };
+    return { x: W * 0.81, y: H * 0.77, r: Math.max(32, Math.min(W, H) * 0.048) };
+  }
+
+  function marsPos() {
+    return { x: W * 0.08, y: H * 0.32, r: Math.max(20, Math.min(W, H) * 0.028) };
   }
 
   // Bezier control points: enters top-left, sweeps close past Earth, exits bottom-right,
@@ -1969,18 +2126,39 @@
   function drawEarth(now) {
     const { x, y, r } = earthPos();
     const pulse = 1 + Math.sin(now / 700) * 0.05;
-    const glow = ctx.createRadialGradient(x, y, r * 0.3, x, y, r * pulse * 2.4);
-    glow.addColorStop(0, 'rgba(74,154,255,0.28)');
-    glow.addColorStop(1, 'rgba(74,154,255,0)');
+    const glow = ctx.createRadialGradient(x, y, r * 0.3, x, y, r * pulse * 2.3);
+    glow.addColorStop(0, 'rgba(90,160,255,0.3)');
+    glow.addColorStop(1, 'rgba(90,160,255,0)');
     ctx.beginPath();
-    ctx.arc(x, y, r * pulse * 2.4, 0, Math.PI * 2);
+    ctx.arc(x, y, r * pulse * 2.3, 0, Math.PI * 2);
     ctx.fillStyle = glow;
     ctx.fill();
 
     const body = ctx.createRadialGradient(x - r * 0.3, y - r * 0.3, r * 0.1, x, y, r);
-    body.addColorStop(0, '#5FA8FF');
-    body.addColorStop(0.6, '#1A6AE0');
-    body.addColorStop(1, '#0B2E6B');
+    body.addColorStop(0, '#8FC0F5');
+    body.addColorStop(0.55, '#2C74D6');
+    body.addColorStop(1, '#0E3268');
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fillStyle = body;
+    ctx.fill();
+  }
+
+  function drawMars(now) {
+    const { x, y, r } = marsPos();
+    const pulse = 1 + Math.sin(now / 900 + 2) * 0.04;
+    const glow = ctx.createRadialGradient(x, y, r * 0.3, x, y, r * pulse * 2.15);
+    glow.addColorStop(0, 'rgba(200,85,30,0.28)');
+    glow.addColorStop(1, 'rgba(200,85,30,0)');
+    ctx.beginPath();
+    ctx.arc(x, y, r * pulse * 2.15, 0, Math.PI * 2);
+    ctx.fillStyle = glow;
+    ctx.fill();
+
+    const body = ctx.createRadialGradient(x - r * 0.3, y - r * 0.3, r * 0.1, x, y, r);
+    body.addColorStop(0, '#DE8058');
+    body.addColorStop(0.6, '#C1440E');
+    body.addColorStop(1, '#5C1D07');
     ctx.beginPath();
     ctx.arc(x, y, r, 0, Math.PI * 2);
     ctx.fillStyle = body;
@@ -2020,6 +2198,7 @@
     if (!W || !H) { resize(); animId = requestAnimationFrame(draw); return; }
     ctx.clearRect(0, 0, W, H);
     drawPathHint();
+    drawMars(now);
     drawEarth(now);
 
     const elapsed = (now - startTime) % LOOP_MS;
