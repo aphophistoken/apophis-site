@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="APOPHIS, God of Chaos Token | Built on Solana" />
 <meta name="twitter:description" content="Counting down to the April 13, 2029 Apophis flyby. $APOPHIS, SPL token on Solana." />
-<meta name="theme-color" content="#04040E" />
+<meta name="theme-color" content="#000000" />
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
 <style>
@@ -66,12 +66,16 @@
     position: fixed;
     top: 0; left: 0; right: 0;
     z-index: 100;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
     padding: 1rem 2.5rem;
     background: linear-gradient(to bottom, rgba(4,4,14,0.95), transparent);
     backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
   }
   .nav-logo {
     font-family: 'Orbitron', monospace;
@@ -85,16 +89,17 @@
   nav ul {
     list-style: none;
     display: flex;
-    gap: 2rem;
+    gap: 1.25rem;
   }
   nav ul a {
     text-decoration: none;
     color: var(--dim);
-    font-size: 0.8rem;
-    letter-spacing: 0.12em;
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
     font-family: 'Space Mono', monospace;
     transition: color 0.2s;
+    white-space: nowrap;
   }
   nav ul a:hover { color: var(--gold); }
 
@@ -996,7 +1001,8 @@
 
 <!-- NAV -->
 <nav>
-  <a class="nav-logo" href="#">APO<span>PHIS</span></a>
+  <div class="nav-inner">
+  <a class="nav-logo" href="#">$APO<span>PHIS</span></a>
   <ul id="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#tokenomics">Tokenomics</a></li>
@@ -1015,6 +1021,7 @@
   <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
     <span></span><span></span><span></span>
   </button>
+  </div>
 </nav>
 
 <!-- HERO -->
@@ -1084,7 +1091,7 @@
       <span class="stat-label">Total Supply</span>
     </div>
     <div class="stat-cell">
-      <span class="stat-num">19,000<span style="font-size:1rem">mi</span></span>
+      <span class="stat-num">32,000<span style="font-size:1rem">km</span></span>
       <span class="stat-label">Closest Flyby Distance</span>
     </div>
     <div class="stat-cell">
